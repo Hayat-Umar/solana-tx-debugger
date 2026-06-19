@@ -1,0 +1,8 @@
+Program 9xQeWvG816bUx9EP invoke [1]
+Program log: Instruction: Withdraw
+Program log: AnchorError caused by account: vault.
+Program log: Error Code: ConstraintSeeds. Error Number: 2006.
+Program log: Error Message: A seeds constraint was violated.
+Program 9xQeWvG816bUx9EP consumed 18452 of 200000 compute units
+Program 9xQeWvG816bUx9EP failed: custom program error: 0x7d6
+
